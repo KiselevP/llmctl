@@ -1,0 +1,7 @@
+/target
+*.app
+*.log
+*.log.*
+.DS_Store
+.env
+GEMINI.md
