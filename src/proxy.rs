@@ -482,15 +482,11 @@ pub(crate) fn sse_line_has_token(line: &str) -> bool {
             return true;
         }
     }
-    if choice
+    choice
         .get("text")
         .and_then(Value::as_str)
         .map(|s| !s.is_empty())
         .unwrap_or(false)
-    {
-        return true;
-    }
-    false
 }
 
 async fn proxy_v1(
